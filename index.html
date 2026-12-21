@@ -36,7 +36,7 @@
       border-bottom: 1px solid #222;
     }
     nav .inner { display: flex; justify-content: space-between; align-items: center; height: 72px; }
-    .logo { font-size: 28px; font-weight: 700; color: var(--accent); }
+    .logo img { height: 44px; width: auto; }
     nav ul { display: flex; gap: 32px; list-style: none; }
     nav a { color: var(--text); font-weight: 500; font-size: 15px; }
     nav a:hover { color: var(--accent); }
@@ -59,7 +59,8 @@
       opacity: 0.25; mix-blend-mode: luminosity;
     }
     .hero-content { position: relative; z-index: 2; max-width: 650px; }
-    .hero h1 { font-size: clamp(64px, 10vw, 120px); line-height: 0.9; color: var(--accent); margin-bottom: 16px; }
+    .hero .logo-hero { margin-bottom: 16px; }
+    .hero .logo-hero img { height: clamp(80px, 14vw, 160px); width: auto; }
     .hero .tagline { font-size: 22px; font-weight: 300; margin-bottom: 24px; color: var(--muted); }
     .hero p { font-size: 18px; margin-bottom: 32px; max-width: 500px; }
     .section { padding: 100px 0; }
@@ -85,7 +86,7 @@
     @media (max-width: 768px) {
       nav ul { display: none; }
       .founder { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 72px; }
+      .hero .logo-hero img { height: 90px; }
     }
     footer { background: #050505; padding: 60px 0 30px; border-top: 1px solid #222; text-align: center; color: var(--muted); }
     .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 40px; }
@@ -96,7 +97,7 @@
 <body>
   <nav>
     <div class="container inner">
-      <div class="logo">R3H</div>
+      <a href="#" class="logo"><img src="logo.svg" alt="R3H"></a>
       <ul>
         <li><a href="#story">Story</a></li>
         <li><a href="#trilogy">The Trilogy</a></li>
@@ -109,7 +110,7 @@
 
   <header class="hero">
     <div class="container hero-content">
-      <h1>R3H</h1>
+      <div class="logo-hero"><img src="logo.svg" alt="R3H"></div>
       <p class="tagline">Hydration. Reimagined.</p>
       <p>The fresh rebrand of R3SUP. Same elite formula. New name. Resupply your Heart, Body and Mind with the minerals, electrolytes and selenium your body is deficient in.</p>
       <a href="#products" class="btn">Explore the Range</a>
@@ -120,7 +121,7 @@
     <div class="container">
       <h2 class="section-title">A Fresh Start</h2>
       <p class="section-sub">R3H is the next chapter of the hydration that started as R3SUP. Military precision. Maximum dosage. Zero compromise.</p>
-      <p style="max-width: 700px; font-size: 18px;">R3H stands for Resupply — Heart, Body & Mind. Born from the same philosophy that carried Ant Middleton through the world’s toughest environments: resupply what matters most. No sugar. No calories. Maximum electrolytes plus selenium for focus, organ function and mental clarity. The drink that helps you push back.</p>
+      <p style="max-width: 700px; font-size: 18px;">R3H stands for Resupply — Heart, Body & Mind. Born from the same philosophy that carried Ant Middleton through the world's toughest environments: resupply what matters most. No sugar. No calories. Maximum electrolytes plus selenium for focus, organ function and mental clarity. The drink that helps you push back.</p>
     </div>
   </section>
 
@@ -195,7 +196,7 @@
         <div class="benefit"><strong>Max</strong> Electrolytes</div>
         <div class="benefit"><strong>Selenium</strong> for Focus</div>
       </div>
-      <p style="text-align: center; margin-top: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Developed and perfected by Ant Middleton after years of trialling with athletes, operators and everyday high performers. You’ll notice the difference after the first bottle.</p>
+      <p style="text-align: center; margin-top: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Developed and perfected by Ant Middleton after years of trialling with athletes, operators and everyday high performers. You'll notice the difference after the first bottle.</p>
     </div>
   </section>
 
@@ -206,7 +207,7 @@
         <h2 class="section-title">The Man Behind R3H</h2>
         <p style="font-size: 18px; margin-bottom: 24px;">Ant Middleton — former Special Forces, adventurer, bestselling author and the creator of the original R3SUP formula — has rebranded the drink that carries his philosophy into R3H.</p>
         <p>From the mountains of K2 and Everest to the demands of daily life, Ant built this hydration to resupply what the body is deficient in. Now, as R3H, the mission continues: Heart. Body. Mind.</p>
-        <a href="https://antmiddleton.com" class="btn" style="margin-top: 24px;" target="_blank">Visit Ant’s Site</a>
+        <a href="https://antmiddleton.com" class="btn" style="margin-top: 24px;" target="_blank">Visit Ant's Site</a>
       </div>
     </div>
   </section>
@@ -221,7 +222,7 @@
 
   <footer>
     <div class="container">
-      <div class="logo" style="font-size: 24px; margin-bottom: 16px;">R3H</div>
+      <div class="logo" style="margin-bottom: 16px;"><img src="logo.svg" alt="R3H" style="height: 36px; width: auto;"></div>
       <p>Hydration Reimagined. Heart. Body. Mind.</p>
       <p style="margin-top: 24px; font-size: 14px;">© 2026 R3H. All rights reserved. Rebrand of R3SUP.</p>
     </div>
