@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="R3H">
-  <defs>
-    <style>
-      .r3h { font-family: 'Arial Black', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-size: 150px; fill: none; stroke: #c8f542; stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
-    </style>
-  </defs>
-  <text x="20" y="150" class="r3h">R3H</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="R3H">
+  <g fill="none" stroke="#c8f542" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 40 L60 240 M60 40 L170 40 Q230 40 230 100 Q230 160 170 160 L60 160 M170 160 L250 240"/>
+    <path d="M310 60 Q310 40 350 40 Q420 40 420 110 Q420 150 360 150 Q300 150 300 190 Q300 250 380 250 Q450 250 450 210"/>
+    <path d="M520 40 L520 240 M520 140 L700 140 M700 40 L700 240"/>
+  </g>
 </svg>
