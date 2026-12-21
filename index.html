@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R3H — Hydration Reimagined | Heart. Body. Mind.</title>
+  <meta name="description" content="R3H is the fresh rebrand of R3SUP. Resupply your Heart, Body and Mind with premium hydration — no sugar, no calories, maximum electrolytes + selenium for focus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #141414;
+      --accent: #c8f542;
+      --accent-dark: #9bc42e;
+      --text: #f5f5f5;
+      --muted: #a0a0a0;
+      --green: #1a3a1a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    h1, h2, h3, .logo { font-family: 'Oswald', sans-serif; letter-spacing: 0.02em; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-dark); }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      background: rgba(10,10,10,0.85); backdrop-filter: blur(12px);
+      border-bottom: 1px solid #222;
+    }
+    nav .inner { display: flex; justify-content: space-between; align-items: center; height: 72px; }
+    .logo { font-size: 28px; font-weight: 700; color: var(--accent); }
+    nav ul { display: flex; gap: 32px; list-style: none; }
+    nav a { color: var(--text); font-weight: 500; font-size: 15px; }
+    nav a:hover { color: var(--accent); }
+    .btn {
+      display: inline-block; background: var(--accent); color: #000;
+      padding: 14px 32px; border-radius: 4px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.05em; transition: all 0.2s;
+    }
+    .btn:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+    .btn-outline:hover { background: var(--accent); color: #000; }
+    .hero {
+      min-height: 100vh; display: flex; align-items: center; padding-top: 72px;
+      background: linear-gradient(135deg, #0a0a0a 0%, #111 50%, #0a1a0a 100%);
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: url('https://images.squarespace-cdn.com/content/v1/66d4c041a2af3d572af53098/50183176-c6a7-4746-8a8a-7d03cee85f2f/HomepageBanner_2.jpg') center/cover no-repeat;
+      opacity: 0.25; mix-blend-mode: luminosity;
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 650px; }
+    .hero h1 { font-size: clamp(64px, 10vw, 120px); line-height: 0.9; color: var(--accent); margin-bottom: 16px; }
+    .hero .tagline { font-size: 22px; font-weight: 300; margin-bottom: 24px; color: var(--muted); }
+    .hero p { font-size: 18px; margin-bottom: 32px; max-width: 500px; }
+    .section { padding: 100px 0; }
+    .section-title { font-size: 48px; margin-bottom: 16px; }
+    .section-sub { color: var(--muted); font-size: 18px; margin-bottom: 48px; max-width: 600px; }
+    .trilogy { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+    .card {
+      background: var(--surface); padding: 40px 32px; border-radius: 8px;
+      border: 1px solid #222; transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .card h3 { font-size: 32px; color: var(--accent); margin-bottom: 12px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .product {
+      background: var(--surface); border-radius: 8px; overflow: hidden;
+      border: 1px solid #222;
+    }
+    .product img { width: 100%; height: 280px; object-fit: cover; }
+    .product-info { padding: 24px; }
+    .product h3 { font-size: 24px; margin-bottom: 8px; }
+    .founder { display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center; }
+    .founder img { width: 100%; border-radius: 8px; }
+    @media (max-width: 768px) {
+      nav ul { display: none; }
+      .founder { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 72px; }
+    }
+    footer { background: #050505; padding: 60px 0 30px; border-top: 1px solid #222; text-align: center; color: var(--muted); }
+    .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 40px; }
+    .benefit { text-align: center; padding: 24px; }
+    .benefit strong { display: block; font-size: 28px; color: var(--accent); margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container inner">
+      <div class="logo">R3H</div>
+      <ul>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#trilogy">The Trilogy</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <h1>R3H</h1>
+      <p class="tagline">Hydration. Reimagined.</p>
+      <p>The fresh rebrand of R3SUP. Same elite formula. New name. Resupply your Heart, Body and Mind with the minerals, electrolytes and selenium your body is deficient in.</p>
+      <a href="#products" class="btn">Explore the Range</a>
+    </div>
+  </header>
+
+  <section id="story" class="section">
+    <div class="container">
+      <h2 class="section-title">A Fresh Start</h2>
+      <p class="section-sub">R3H is the next chapter of the hydration that started as R3SUP. Military precision. Maximum dosage. Zero compromise.</p>
+      <p style="max-width: 700px; font-size: 18px;">R3H stands for Resupply — Heart, Body & Mind. Born from the same philosophy that carried Ant Middleton through the world’s toughest environments: resupply what matters most. No sugar. No calories. Maximum electrolytes plus selenium for focus, organ function and mental clarity. The drink that helps you push back.</p>
+    </div>
+  </section>
+
+  <section id="trilogy" class="section" style="background: #0d0d0d;">
+    <div class="container">
+      <h2 class="section-title">The Trilogy</h2>
+      <p class="section-sub">Heart. Body. Mind. One bottle. Complete resupply.</p>
+      <div class="trilogy">
+        <div class="card">
+          <h3>Heart</h3>
+          <p>Resilience and wellbeing. Support recovery, energy and the ability to keep going when it matters.</p>
+        </div>
+        <div class="card">
+          <h3>Body</h3>
+          <p>Hydration and essential nutrients. Replenish electrolytes, magnesium, vitamins and minerals lost through daily life and training.</p>
+        </div>
+        <div class="card">
+          <h3>Mind</h3>
+          <p>Clarity and focus. Selenium helps clear brain fog, supports cognitive function and keeps you sharp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <div class="container">
+      <h2 class="section-title">The Range</h2>
+      <p class="section-sub">Same proven formula. Fresh R3H identity. Available in Australia and expanding.</p>
+      <div class="products">
+        <div class="product">
+          <img src="https://images.squarespace-cdn.com/content/v1/66d4c041a2af3d572af53098/50183176-c6a7-4746-8a8a-7d03cee85f2f/HomepageBanner_2.jpg" alt="R3H hydration bottles">
+          <div class="product-info">
+            <h3>Lemon Lime Twist</h3>
+            <p>Crisp, refreshing, maximum electrolytes + selenium.</p>
+          </div>
+        </div>
+        <div class="product">
+          <img src="https://images.squarespace-cdn.com/content/v1/66d4c041a2af3d572af53098/50183176-c6a7-4746-8a8a-7d03cee85f2f/HomepageBanner_2.jpg" alt="Yuzu Green Tea">
+          <div class="product-info">
+            <h3>Yuzu Green Tea</h3>
+            <p>Clean, vibrant, the ultimate daily hydration.</p>
+          </div>
+        </div>
+        <div class="product">
+          <img src="https://images.squarespace-cdn.com/content/v1/66d4c041a2af3d572af53098/50183176-c6a7-4746-8a8a-7d03cee85f2f/HomepageBanner_2.jpg" alt="Watermelon Crush">
+          <div class="product-info">
+            <h3>Watermelon Crush</h3>
+            <p>Sweet, juicy, zero sugar. Pure performance.</p>
+          </div>
+        </div>
+        <div class="product">
+          <img src="https://images.squarespace-cdn.com/content/v1/66d4c041a2af3d572af53098/50183176-c6a7-4746-8a8a-7d03cee85f2f/HomepageBanner_2.jpg" alt="Peach Punch">
+          <div class="product-info">
+            <h3>Peach Punch</h3>
+            <p>Juicy peach flavour. Resupply on demand.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 48px;">
+        <a href="https://www.r3sup.com/shop" class="btn" target="_blank">Shop the Current Range</a>
+        <p style="margin-top: 16px; color: var(--muted); font-size: 14px;">Full R3H packaging and shop launching soon on r3h.com</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: #0d0d0d;">
+    <div class="container">
+      <h2 class="section-title">Why R3H</h2>
+      <div class="benefits-grid">
+        <div class="benefit"><strong>0g</strong> Sugar</div>
+        <div class="benefit"><strong>0</strong> Calories</div>
+        <div class="benefit"><strong>Max</strong> Electrolytes</div>
+        <div class="benefit"><strong>Selenium</strong> for Focus</div>
+      </div>
+      <p style="text-align: center; margin-top: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Developed and perfected by Ant Middleton after years of trialling with athletes, operators and everyday high performers. You’ll notice the difference after the first bottle.</p>
+    </div>
+  </section>
+
+  <section id="founder" class="section">
+    <div class="container founder">
+      <img src="https://images.squarespace-cdn.com/content/v1/5f7b7458f26ed859cf7e4c97/1603609226406-6NLMNPA27MXVAACWSUT2/Ant_Middleton_0021.jpg" alt="Ant Middleton — Founder of R3H">
+      <div>
+        <h2 class="section-title">The Man Behind R3H</h2>
+        <p style="font-size: 18px; margin-bottom: 24px;">Ant Middleton — former Special Forces, adventurer, bestselling author and the creator of the original R3SUP formula — has rebranded the drink that carries his philosophy into R3H.</p>
+        <p>From the mountains of K2 and Everest to the demands of daily life, Ant built this hydration to resupply what the body is deficient in. Now, as R3H, the mission continues: Heart. Body. Mind.</p>
+        <a href="https://antmiddleton.com" class="btn" style="margin-top: 24px;" target="_blank">Visit Ant’s Site</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section" style="background: #0d0d0d; text-align: center;">
+    <div class="container">
+      <h2 class="section-title">Launching on r3h.com</h2>
+      <p class="section-sub" style="margin-left: auto; margin-right: auto;">The full R3H experience is coming. Stay connected for the official launch, new packaging and expanded availability.</p>
+      <a href="mailto:info@r3h.com" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="logo" style="font-size: 24px; margin-bottom: 16px;">R3H</div>
+      <p>Hydration Reimagined. Heart. Body. Mind.</p>
+      <p style="margin-top: 24px; font-size: 14px;">© 2026 R3H. All rights reserved. Rebrand of R3SUP.</p>
+    </div>
+  </footer>
+</body>
+</html>
