@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="R3H">
-  <g fill="none" stroke="#000000" stroke-width="16" stroke-linejoin="miter" stroke-linecap="square">
+  <g fill="none" stroke="#000000" stroke-width="14" stroke-linejoin="miter" stroke-linecap="square">
     <!-- R: vertical stem, top arm, angular leg cut -->
     <path d="M50 20 L50 260"/>
     <path d="M50 20 L200 20 Q250 20 250 90 Q250 150 200 150 L50 150"/>
