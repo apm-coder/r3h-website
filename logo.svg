@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="R3H">
-  <g fill="none" stroke="#c8f542" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M60 40 L60 240 M60 40 L170 40 Q230 40 230 100 Q230 160 170 160 L60 160 M170 160 L250 240"/>
-    <path d="M310 60 Q310 40 350 40 Q420 40 420 110 Q420 150 360 150 Q300 150 300 190 Q300 250 380 250 Q450 250 450 210"/>
-    <path d="M520 40 L520 240 M520 140 L700 140 M700 40 L700 240"/>
+  <g fill="#ffffff" stroke="#000000" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <!-- R -->
+    <path d="M55 35 L55 245 M55 35 L175 35 Q250 35 250 105 Q250 175 175 175 L55 175 M175 175 L255 245"/>
+    <!-- 3 -->
+    <path d="M320 65 Q320 35 375 35 Q470 35 470 115 Q470 165 390 165 Q315 165 315 215 Q315 275 400 275 Q495 275 495 215"/>
+    <!-- H -->
+    <path d="M545 35 L545 245 M545 140 L745 140 M745 35 L745 245"/>
   </g>
 </svg>
