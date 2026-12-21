@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" role="img" aria-label="R3H">
-  <g fill="none" stroke="#c8f542" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-    <!-- R -->
-    <path d="M30 160 L30 40 L95 40 Q140 40 140 75 Q140 105 105 105 L30 105 M95 105 L150 160"/>
-    <!-- 3 -->
-    <path d="M190 55 Q190 30 225 30 Q260 30 260 60 Q260 85 225 85 Q260 85 260 115 Q260 145 225 145 Q190 145 190 120"/>
-    <path d="M190 85 L250 85"/>
-    <!-- H -->
-    <path d="M300 40 L300 160 M360 40 L360 160 M300 100 L360 100"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="R3H">
+  <g fill="none" stroke="#000000" stroke-width="14" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- R: vertical stem, top arm, angular leg cut -->
+    <path d="M50 20 L50 260"/>
+    <path d="M50 20 L200 20 Q250 20 250 90 Q250 150 200 150 L50 150"/>
+    <path d="M200 150 L280 260"/>
+    <!-- 3: two stacked angular bowls -->
+    <path d="M330 60 Q330 20 390 20 Q500 20 500 110 Q500 160 430 160 L330 160"/>
+    <path d="M330 160 Q330 190 390 190 Q500 190 500 270 Q500 300 430 300 L330 300"/>
+    <!-- H: two stems, angular crossbar -->
+    <path d="M570 20 L570 260"/>
+    <path d="M570 140 L840 140"/>
+    <path d="M840 20 L840 260"/>
   </g>
 </svg>
