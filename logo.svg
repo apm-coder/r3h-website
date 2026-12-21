@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" role="img" aria-label="R3H">
-  <g fill="none" stroke="#c8f542" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="R3H">
+  <g fill="none" stroke="#000000" stroke-width="5" stroke-linejoin="miter" stroke-linecap="square">
     <!-- R -->
-    <path d="M30 160 L30 40 L95 40 Q140 40 140 75 Q140 105 105 105 L30 105 M95 105 L150 160"/>
+    <path d="M28 165 L28 35 L100 35 Q150 35 150 72 Q150 100 112 100 L28 100 M112 100 L165 165"/>
     <!-- 3 -->
-    <path d="M190 55 Q190 30 225 30 Q260 30 260 60 Q260 85 225 85 Q260 85 260 115 Q260 145 225 145 Q190 145 190 120"/>
-    <path d="M190 85 L250 85"/>
+    <path d="M215 58 Q215 28 250 28 Q285 28 285 60 Q285 88 250 88 Q285 88 285 118 Q285 150 250 150 Q215 150 215 120"/>
+    <path d="M215 88 L278 88"/>
     <!-- H -->
-    <path d="M300 40 L300 160 M360 40 L360 160 M300 100 L360 100"/>
+    <path d="M330 35 L330 165 M390 35 L390 165 M330 100 L390 100"/>
   </g>
 </svg>
